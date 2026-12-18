@@ -1,0 +1,294 @@
+{
+  "about": "Seedance 2.5 prompts with the clip each one made on eroq (type \"exact\"), and eroq video-effect recipes (type \"effect\", run with a picture you bring). Prompts are CC0 1.0. https://github.com/eroqai/seedance-2-5-prompts",
+  "read_on": "2026-12-18",
+  "endpoint": "POST https://eroq.ai/v1/videos/generations",
+  "notes": {
+    "exact": "body = the settings the clip was rendered with (seed and audio listed only where we recorded them).",
+    "effect": "body = the recipe as eroq sends it, with suggested settings (5 s, 480p); add your picture in references. Pumpkin head, Sheet ghost and Bat swarm leave their light clause open for your own words: it holds its default words here. picture=first_frame: the picture opens the clip (aspect \"retain\" keeps its ratio). picture=reference: reference_mode \"identity\", the engine builds the scene around who is in the picture. Seedance refuses a photo of a realistic person as the first frame."
+  },
+  "prompts": [
+    {
+      "id": "orbit",
+      "title": "Orbit around a still subject in a moving crowd",
+      "gif": "assets/seedance-2-5-orbit.gif",
+      "rendered": "2026-12-10",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Smooth 360-degree orbit around a woman in her mid-thirties with warm brown skin and short dark natural curls, in a long red wool coat, standing still in the middle of a busy sunlit plaza between glass high-rises in an American downtown at noon, office workers streaming past her in motion blur while she stays perfectly still and calm. Steadicam orbit, 35mm, bright daylight, deep blue sky, natural colors. No neon, no night, no signs, no text, no logos.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9",
+        "seed": 1010,
+        "audio": false
+      },
+      "why": "The subject is told to stay perfectly still while the crowd streams past, so the only motion that reads is the camera's. Seedance turned about 180 degrees, not the 360 asked. A first take that described her only as \"a woman in her thirties\" came out with the face of a well-known actress and was dropped: this second prompt gives her skin and hair.",
+      "type": "exact"
+    },
+    {
+      "id": "crane-up",
+      "title": "Crane up from a couple to the whole town",
+      "gif": "assets/seedance-2-5-crane-up.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Crane shot rising from a couple slow dancing alone on an empty cobblestone town square at dusk, up above the string lights and the rooftops until the whole old town glows below, cinematic, warm palette",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "The move has a start (the couple), a path (above the string lights and the rooftops) and an end (the whole old town below), so the camera knows where to stop.",
+      "type": "exact"
+    },
+    {
+      "id": "dolly-zoom",
+      "title": "Dolly zoom in a hotel corridor",
+      "gif": "assets/seedance-2-5-dolly-zoom.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Classic vertigo dolly zoom: the camera dollies forward while zooming out at the same time, so the woman in a black dress standing in the middle of a long hotel corridor stays exactly the same size in the centre of the frame, while the corridor walls, doors and lamps behind her stretch away and warp dramatically, eerie warm light, cinematic",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "It spells out the mechanics (dolly forward while zooming out), what stays fixed (her size in the centre of the frame) and what changes (the walls stretch and warp). Our first prompt for this move only named the effect (\"Dolly zoom vertigo effect on a man in a grey suit…\") and was not kept; the clip shown comes from this one.",
+      "type": "exact"
+    },
+    {
+      "id": "bullet-time",
+      "title": "Bullet time over a rooftop gap",
+      "gif": "assets/seedance-2-5-bullet-time.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Bullet time: time is completely frozen. A male parkour athlete in his twenties hangs motionless in mid-air above a rooftop gap, every raindrop around him suspended and still, while the camera alone glides in a smooth half circle around him at constant height, revealing the city behind, nothing moves except the camera, cinematic",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "Frozen time is said three ways (\"time is completely frozen\", \"hangs motionless\", \"nothing moves except the camera\"), and the move is bounded: a half circle at constant height. Even so, the athlete does not stay frozen: he moves through his jump. Our first bullet-time prompt (a breakdancer mid-spin) was not kept.",
+      "type": "exact"
+    },
+    {
+      "id": "whip-pan",
+      "title": "Whip pan from the stove to the pass",
+      "gif": "assets/seedance-2-5-whip-pan.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Fast whip pan across a busy restaurant kitchen, from a chef tossing flames in a wok to a waiter catching the finished plate at the pass, streaking motion blur between the two, warm tungsten light, cinematic",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "Both ends of the pan are named (the flames, the plate at the pass) with the blur between them, so the move has somewhere to land. In the clip a cook sets the plate down on the pass; no waiter catches it.",
+      "type": "exact"
+    },
+    {
+      "id": "handheld",
+      "title": "Handheld follow up a subway staircase",
+      "gif": "assets/seedance-2-5-handheld.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Handheld camera following a man in his late thirties with a short grey beard and a navy work jacket as he jogs up a crowded subway staircase into bright morning daylight, subtle documentary shake, natural light, real street life, cinematic",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "Handheld gets a reason to move (he jogs up into daylight) and a limit (\"subtle documentary shake\"). It is our second prompt for this move: the first followed \"a young woman in a denim jacket\" and was not kept; this one gives an age and precise features.",
+      "type": "exact"
+    },
+    {
+      "id": "pull-back",
+      "title": "Pull-back from a violinist to the skyline",
+      "gif": "assets/seedance-2-5-pull-back.gif",
+      "rendered": "2026-12-09",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Slow pull-back away from a lone violinist playing on a rooftop at blue hour, gradually revealing the whole glittering city skyline around her, cinematic, wide anamorphic",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9"
+      },
+      "why": "About 25 words are enough for one move in five seconds: start close on one subject, then say what the move reveals (\"the whole glittering city skyline\").",
+      "type": "exact"
+    },
+    {
+      "id": "boxer-close-up",
+      "title": "Slow-motion close-up, the face kept out of frame",
+      "gif": "assets/seedance-2-5-boxer-close-up.gif",
+      "rendered": "2026-12-10",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Extreme close-up, slow motion, the boxer's face stays out of frame: only the wrapped fist, forearm and shoulder of a man in his thirties with light olive skin, in plain black hand wraps, landing a punch on a plain, unbranded tan leather heavy bag in an old warehouse gym, the bag's surface rippling, sweat droplets and chalk dust bursting off the impact, frozen in shafts of bright morning sun pouring through high windows, 1/2000 s shutter, 85mm, natural colors. Daylight only. No faces, no red lights, no text, no logos, no lettering.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9",
+        "seed": 1010,
+        "audio": false
+      },
+      "why": "The first take showed the boxer's face, which looked like a known actor; this prompt keeps it out of frame twice (\"the boxer's face stays out of frame\", \"No faces\"). Shutter and lens (\"1/2000 s shutter, 85mm\") ask for the slow-motion look in camera terms. The GIF is the clip trimmed to 4.6 s with a 0.4 s crossfade, so it loops.",
+      "type": "exact"
+    },
+    {
+      "id": "festival-push-in",
+      "title": "Push-in through a festival crowd",
+      "gif": "assets/seedance-2-5-festival-push-in.gif",
+      "rendered": "2026-12-10",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Push-in from the middle of a huge open-air summer festival crowd, a few fans' shoulders and raised hands sharp in the foreground, everyone in the crowd wearing t-shirts, tank tops and summer shirts, toward a big main stage with steel truss and speaker stacks where a DJ in her thirties with light brown skin and a high curly ponytail, in a white linen shirt, stands at plain, unbranded DJ equipment and throws both arms up as confetti cannons fire, golden confetti glittering in bright afternoon sun, deep blue sky. Crane-like push-in, 24mm, real crowd, summer daylight grade. No bare backs, no shirtless people, no lasers, no night, no banners, no screens, no text, no logos, no lettering.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "16:9",
+        "seed": 1010,
+        "audio": false
+      },
+      "why": "This is our third prompt for the shot. The first gave a field of hands that looked generated and a stage like a white box; the second pushed in from the middle of the crowd toward a real stage with speaker stacks; the third added, word for word, the clothing line, \"plain, unbranded DJ equipment\" and \"no bare backs, no shirtless people\". The \"No …\" list is followed only in part: two or three bare shoulders remain in the background.",
+      "type": "exact"
+    },
+    {
+      "id": "multi-shot-space",
+      "title": "Two shots in one clip (multi-shot)",
+      "gif": "assets/seedance-2-5-multi-shot-space.gif",
+      "rendered": "2026-12-10",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Original space action in hard sunlight: two astronauts in completely plain, unmarked white suits with mirrored gold visors (no flags, no patches, no emblems, no name tags on the suits) wrestle on the outside of a slowly spinning space-station truss in low Earth orbit, the blue curve of Earth and white clouds filling the lower frame, the sun flaring off their visors, a severed tether whipping past. IMAX-like clarity, crisp daylight contrast, natural colors. No black hole, no planet rings, no flags, no mission patches, no text, no logos, no lettering.",
+        "shots": [
+          {
+            "prompt": "Wide: the station truss spins slowly against the Earth; one astronaut kicks the other off the truss.",
+            "seconds": 3
+          },
+          {
+            "prompt": "Close-up: a plain white gloved hand catches a handrail at the last second, the unmarked white sleeve and the gold visor in frame, Earth turning behind.",
+            "seconds": 2
+          }
+        ],
+        "resolution": "720p",
+        "aspect": "16:9",
+        "seed": 1010,
+        "audio": false
+      },
+      "why": "What both shots share goes in `prompt`; each shot gets its own line and length in `shots`. Seedance cuts inside the clip and keeps the suits, the station and the light from one shot to the next. Even with \"completely plain, unmarked … no flags, no patches\", it stitched a flag on a shoulder in the close-up for 0.75 s: we cut those 18 frames, so the GIF runs 4.3 s instead of 5.",
+      "type": "exact"
+    },
+    {
+      "id": "effect-burning-man",
+      "type": "effect",
+      "title": "Burning man: a double made of fire",
+      "gif": "assets/seedance-2-5-effect-burning-man.gif",
+      "picture": "first_frame",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=burning-man",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "A double of the person in the picture made entirely of fire steps out in front of them, flames roaring, and reaches out for a handshake; they hesitate, then take the burning hand, face to face with their flaming counterpart, warm firelight on their face. Cinematic, dramatic.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "retain"
+      },
+      "why": "The recipe is a sequence with a turn: the double steps out, reaches out, a hesitation, then the handshake. Beats in order, the way the prompt guide asks for."
+    },
+    {
+      "id": "effect-clones",
+      "type": "effect",
+      "title": "Clones moving in sync",
+      "gif": "assets/seedance-2-5-effect-clones.gif",
+      "picture": "first_frame",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=clones",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Identical clones of the person in the picture appear throughout the scene, same face, same outfit, all mirroring their movements in perfect sync, while the original steps forward toward the camera. Steady camera, music-video energy.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "retain"
+      },
+      "why": "It says what the copies share (same face, same outfit, the same movements) and gives the original a different action (stepping toward the camera), so the copies read as copies."
+    },
+    {
+      "id": "effect-melting",
+      "type": "effect",
+      "title": "Melting into a glossy puddle",
+      "gif": "assets/seedance-2-5-effect-melting.gif",
+      "picture": "first_frame",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=melting",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "The person in the picture slowly melts into a glossy puddle: their body softens and drips, their clothes and accessories stretch into shiny liquid trails, until everything pools on the ground. Smooth, surreal, realistic liquid.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "retain"
+      },
+      "why": "The change is written in stages (the body softens and drips, the clothes stretch into trails, everything pools), and the material is named (\"glossy\", \"realistic liquid\")."
+    },
+    {
+      "id": "effect-studio-slide",
+      "type": "effect",
+      "title": "Studio slide: copies in layered 3D motion",
+      "gif": "assets/seedance-2-5-effect-studio-slide.gif",
+      "picture": "reference",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=studio-slide",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "Against a solid colour studio background, several copies of the person in the picture appear at once at different sizes, angles and depths, and smoothly slide past one another in layered 3D motion, each one posing. Clean fashion-reel look.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "3:4",
+        "reference_mode": "identity"
+      },
+      "why": "A plain background and a single kind of motion (layers sliding past each other) keep several copies of one person readable."
+    },
+    {
+      "id": "effect-pumpkin-head",
+      "type": "effect",
+      "title": "Pumpkin head",
+      "gif": "assets/seedance-2-5-effect-pumpkin-head.gif",
+      "picture": "reference",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=pumpkin-head",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "The person in the picture walks slowly toward the camera down a foggy cobblestone street at night, in slow motion. Mid-stride their head bursts into a swirl of orange embers and becomes a large carved jack-o'-lantern with a crooked, toothy grin, candlelight flickering inside its eyes; they keep walking, straighten their collar and give the camera a slow, cocky nod. Warm orange glow against cold blue fog, shallow depth of field, fashion-film look.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "3:4",
+        "reference_mode": "identity"
+      },
+      "why": "Slow motion, a walk toward the camera, the change mid-stride, then a reaction after it (the collar, the nod). The light is one contrast, warm orange against cold blue fog: that is the clause you can rewrite."
+    },
+    {
+      "id": "effect-sheet-ghost",
+      "type": "effect",
+      "title": "Sheet ghost",
+      "gif": "assets/seedance-2-5-effect-sheet-ghost.gif",
+      "picture": "reference",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=sheet-ghost",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "The person in the picture stands in the candlelit hallway of an old mansion and looks into the camera with a small smile. A white bedsheet falls from above and covers them completely; it settles into a classic Halloween ghost with two round black eye holes, lifts gently off the floor and floats toward the camera, its hem swaying, the candle flames bending as it drifts past. Warm candlelight, soft haze, cinematic and playful.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "3:4",
+        "reference_mode": "identity"
+      },
+      "why": "Each step of the change is written out (the sheet falls, settles into the ghost, lifts, floats toward the camera), and the candle flames bending as it passes show the motion."
+    },
+    {
+      "id": "effect-bat-swarm",
+      "type": "effect",
+      "title": "Bat swarm under the moon",
+      "gif": "assets/seedance-2-5-effect-bat-swarm.gif",
+      "picture": "reference",
+      "studio": "https://eroq.ai/studio/video?mode=effects&effect=bat-swarm",
+      "body": {
+        "model": "seedance-2-5",
+        "prompt": "The person in the picture stands on a city rooftop at night under a huge full moon, light fog, the wind in their hair, and looks into the camera with a slight smile. They spread their arms and their whole body breaks apart into hundreds of small black bats that whirl upward in a spiral and fly straight at the camera, filling the frame with fluttering wings, before clearing to the empty moonlit rooftop. Cold blue moonlight, cinematic and elegant.",
+        "seconds": 5,
+        "resolution": "480p",
+        "aspect": "3:4",
+        "reference_mode": "identity"
+      },
+      "why": "The swarm gets a path (whirl upward, fly straight at the camera) and an ending (the empty moonlit rooftop), so the clip resolves instead of looping."
+    }
+  ]
+}
